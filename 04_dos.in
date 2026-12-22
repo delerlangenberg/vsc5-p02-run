@@ -1,0 +1,8 @@
+&DOS
+    prefix  = 'BaZr0.75Ti0.25S3'
+    outdir  = './tmp_hse_bzts/'
+    fildos  = 'BaZr0.75Ti0.25S3_hse06.dos'
+    emin    = 0.0
+    emax    = 16.0
+    deltae  = 0.01
+/
