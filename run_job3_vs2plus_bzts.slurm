@@ -15,4 +15,5 @@ module load quantum-espresso/7.3.1-gcc-12.2.0-dpdalnd
 export OMP_NUM_THREADS=1
 export UCX_TLS=self,sm
 
-mpirun -np 128 pw.x -nk 2 -in 03_bzts_vs2plus_relax.in > 03_bzts_vs2plus_relax.out
+mkdir -p ./tmp_vs2_bzts
+mpirun -np 128 pw.x -in 03_bzts_vs2plus_relax.in > 03_bzts_vs2plus_relax.out

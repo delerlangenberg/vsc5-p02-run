@@ -2,7 +2,7 @@
     calculation = 'scf'
     prefix      = 'BaZr0.75Ti0.25S3_hse'
     outdir      = './tmp_hse/'
-    pseudo_dir  = '../../pseudo/'
+    pseudo_dir  = './pseudo/'
 /
 &SYSTEM
     ibrav       = 0
